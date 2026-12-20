@@ -1,0 +1,1166 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OM SAIRAM BUILDERS &amp; DEVELOPERS — Architectural Showcase</title>
+  <meta name="description" content="Editorial architectural residence showcase by OM SAIRAM BUILDERS & DEVELOPERS across Living, Kitchen, Bedroom, and Balcony interior presets." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #08080A;
+      --surface: #101014;
+      --surface-glass: rgba(16, 16, 20, 0.82);
+      --gold: #D4AF37;
+      --gold-bright: #EED587;
+      --gold-line: rgba(212, 175, 55, 0.24);
+      --gold-glow: rgba(212, 175, 55, 0.12);
+      --ivory: #F5F2EA;
+      --muted: #A6A092;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse 75% 45% at 50% 0%, rgba(212, 175, 55, 0.11), transparent 62%),
+        var(--bg);
+      color: var(--ivory);
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    /* Top Bar */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(8, 8, 10, 0.86);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--gold-line);
+    }
+
+    .header-inner {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: var(--ivory);
+    }
+
+    .crest-svg {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+      font-size: clamp(0.95rem, 2vw, 1.2rem);
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .header-nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      transition: color 0.2s ease;
+    }
+
+    .header-nav a:hover {
+      color: var(--gold-bright);
+    }
+
+    /* Above-the-Fold Hero (No Gallery Grid Above Fold) */
+    .hero {
+      padding: clamp(72px, 12vh, 132px) 0 clamp(68px, 10vh, 112px);
+      border-bottom: 1px solid var(--gold-line);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 48px;
+      align-items: end;
+    }
+
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1.35fr 0.65fr;
+        gap: 64px;
+      }
+    }
+
+    .eyebrow {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+
+    .hero-heading {
+      font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+      font-size: clamp(2.5rem, 5.6vw, 4.75rem);
+      font-weight: 600;
+      line-height: 1.04;
+      letter-spacing: 0.01em;
+      color: var(--ivory);
+      max-width: 16ch;
+    }
+
+    .hero-heading em {
+      font-style: italic;
+      color: var(--gold-bright);
+    }
+
+    .hero-copy {
+      margin-top: 26px;
+      max-width: 58ch;
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.75;
+    }
+
+    .hero-actions {
+      margin-top: 34px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .cta-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: 999px;
+      text-decoration: none;
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #08080A;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .cta-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px -14px rgba(238, 213, 135, 0.55);
+    }
+
+    .cta-ghost {
+      display: inline-flex;
+      align-items: center;
+      padding: 13px 22px;
+      border-radius: 999px;
+      text-decoration: none;
+      border: 1px solid var(--gold-line);
+      color: var(--ivory);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .cta-ghost:hover {
+      border-color: var(--gold-bright);
+      color: var(--gold-bright);
+    }
+
+    .pillars {
+      border-top: 1px solid var(--gold-line);
+      padding-top: 24px;
+      display: grid;
+      gap: 22px;
+    }
+
+    .pillar-item {
+      border-bottom: 1px solid rgba(212, 175, 55, 0.12);
+      padding-bottom: 18px;
+    }
+
+    .pillar-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .pillar-title {
+      font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.15rem;
+      color: var(--gold-bright);
+      margin-bottom: 4px;
+    }
+
+    .pillar-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* Sections */
+    .section {
+      padding: clamp(68px, 9vw, 104px) 0;
+      border-bottom: 1px solid var(--gold-line);
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+      margin-bottom: 32px;
+    }
+
+    .section-title {
+      font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+      font-size: clamp(2rem, 4vw, 3.1rem);
+      font-weight: 600;
+      line-height: 1.1;
+      color: var(--ivory);
+    }
+
+    .section-sub {
+      color: var(--muted);
+      font-size: 0.94rem;
+      max-width: 48ch;
+      margin-top: 8px;
+    }
+
+    /* Filter Toolbar */
+    .toolbar {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 18px 20px;
+      border-radius: 16px;
+      background: var(--surface-glass);
+      border: 1px solid var(--gold-line);
+      margin-bottom: 28px;
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .filter-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      min-width: 76px;
+    }
+
+    .filter-btn {
+      appearance: none;
+      background: transparent;
+      color: var(--ivory);
+      border: 1px solid var(--gold-line);
+      border-radius: 999px;
+      padding: 8px 15px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--gold-bright);
+    }
+
+    .filter-btn[aria-pressed="true"] {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #08080A;
+      border-color: var(--gold-bright);
+    }
+
+    .count-readout {
+      margin-left: auto;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    /* Gallery Grid */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    @media (min-width: 560px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .gallery-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 20px;
+      }
+    }
+
+    .card {
+      appearance: none;
+      width: 100%;
+      text-align: left;
+      background: var(--surface);
+      border: 1px solid var(--gold-line);
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.28s ease, border-color 0.25s ease;
+    }
+
+    .card:hover,
+    .card:focus-visible {
+      outline: none;
+      transform: translateY(-4px);
+      border-color: var(--gold-bright);
+    }
+
+    .media-slot {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: #0D0D10;
+      overflow: hidden;
+    }
+
+    .media-slot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s ease;
+    }
+
+    .card:hover .media-slot img {
+      transform: scale(1.05);
+    }
+
+    .media-slot.is-missing img {
+      display: none;
+    }
+
+    .gold-placeholder {
+      display: none;
+      width: 100%;
+      height: 100%;
+      padding: 16px;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 4px;
+      text-align: center;
+      border-bottom: 1px solid var(--gold-line);
+      background: linear-gradient(160deg, rgba(212, 175, 55, 0.08), rgba(8, 8, 10, 0.96));
+    }
+
+    .media-slot.is-missing .gold-placeholder {
+      display: flex;
+    }
+
+    .placeholder-kicker {
+      font-size: 0.64rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .placeholder-title {
+      font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+      font-size: 1rem;
+      color: var(--ivory);
+      text-transform: capitalize;
+    }
+
+    .card-meta {
+      padding: 13px 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border-top: 1px solid rgba(212, 175, 55, 0.12);
+    }
+
+    .card-room {
+      font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.04rem;
+      font-weight: 600;
+      text-transform: capitalize;
+      color: var(--ivory);
+    }
+
+    .card-preset {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--gold-line);
+      background: var(--gold-glow);
+    }
+
+    /* Compact Inquiry Form */
+    .inquiry-card {
+      border-radius: 18px;
+      padding: clamp(22px, 4vw, 38px);
+      background: var(--surface-glass);
+      border: 1px solid var(--gold-line);
+    }
+
+    .inquiry-form {
+      display: grid;
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .inquiry-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 720px) {
+      .inquiry-row {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      background: rgba(8, 8, 10, 0.85);
+      color: var(--ivory);
+      border: 1px solid var(--gold-line);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.92rem;
+      font-family: inherit;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--gold-bright);
+    }
+
+    .inquiry-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn-gold {
+      appearance: none;
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #08080A;
+      border: none;
+      border-radius: 999px;
+      padding: 12px 26px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    .btn-outline {
+      appearance: none;
+      background: transparent;
+      color: var(--gold-bright);
+      border: 1px solid var(--gold-line);
+      border-radius: 999px;
+      padding: 11px 22px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold-bright);
+    }
+
+    .status-msg {
+      font-size: 0.86rem;
+      color: var(--gold-bright);
+      min-height: 1.2em;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: rgba(4, 4, 6, 0.88);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    .lightbox.is-open {
+      display: flex;
+    }
+
+    .lightbox-panel {
+      width: 100%;
+      max-width: 1020px;
+      border-radius: 18px;
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--gold-line);
+    }
+
+    .lightbox-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--gold-line);
+    }
+
+    .lightbox-caption {
+      font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.08rem;
+      color: var(--gold-bright);
+      text-transform: capitalize;
+    }
+
+    .lightbox-controls {
+      display: flex;
+      gap: 8px;
+    }
+
+    .lb-btn {
+      appearance: none;
+      background: transparent;
+      color: var(--ivory);
+      border: 1px solid var(--gold-line);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    .lb-btn:hover {
+      background: var(--gold-bright);
+      color: #08080A;
+      border-color: var(--gold-bright);
+    }
+
+    .lightbox-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background: #08080A;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      touch-action: pan-y;
+    }
+
+    .lightbox-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .lightbox-stage.is-missing img {
+      display: none;
+    }
+
+    .lightbox-placeholder {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at center, rgba(212, 175, 55, 0.12), #08080A);
+    }
+
+    .lightbox-stage.is-missing .lightbox-placeholder {
+      display: flex;
+    }
+
+    /* Footer strictly focused on OM SAIRAM BUILDERS & DEVELOPERS, ending with TANMAY DHEPLE */
+    .site-footer {
+      padding: 52px 0 38px;
+      text-align: center;
+    }
+
+    .footer-builder {
+      font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.15rem, 2.4vw, 1.5rem);
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+    }
+
+    .footer-tagline {
+      margin-top: 8px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .footer-credit {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(212, 175, 55, 0.14);
+      font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+      font-size: 0.92rem;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#top">
+        <!-- Custom SVG Monogram Crest: OS -->
+        <svg class="crest-svg" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <polygon points="24,2 44,13 44,35 24,46 4,35 4,13" stroke="#D4AF37" stroke-width="1.35" fill="rgba(212,175,55,0.06)" />
+          <polygon points="24,7 39,15.5 39,32.5 24,41 9,32.5 9,15.5" stroke="rgba(238,213,135,0.45)" stroke-width="0.9" fill="none" />
+          <text x="24" y="29.5" text-anchor="middle" fill="#EED587" font-family="Cormorant Garamond, Georgia, serif" font-size="16" font-weight="700" letter-spacing="1.5">OS</text>
+        </svg>
+        <span class="brand-title">OM SAIRAM BUILDERS &amp; DEVELOPERS</span>
+      </a>
+      <nav class="header-nav" aria-label="Primary">
+        <a href="#residences">Residences</a>
+        <a href="#inquiry">Inquiry</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. Opening / Above-the-Fold Hero -->
+    <section class="hero" aria-labelledby="heroHeading">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Architectural Residences &bull; Gold &amp; Black Monograph</p>
+          <h1 id="heroHeading" class="hero-heading">
+            Enduring form, <em>quietly composed.</em>
+          </h1>
+          <p class="hero-copy">
+            OM SAIRAM BUILDERS &amp; DEVELOPERS crafts residences guided by structural clarity, calibrated daylight, and enduring material restraint. Each apartment is composed to age gracefully—balancing proportion, shadow, and tactile warmth across every room.
+          </p>
+          <div class="hero-actions">
+            <a class="cta-gold" href="#residences">Explore Residences &rarr;</a>
+            <a class="cta-ghost" href="#inquiry">Private Inquiry</a>
+          </div>
+        </div>
+
+        <div class="pillars" aria-label="Craftsmanship highlights">
+          <div class="pillar-item">
+            <h2 class="pillar-title">Architectural Philosophy</h2>
+            <p class="pillar-desc">Clean sightlines, generous ceiling volumes, and honest spatial transitions from threshold to terrace.</p>
+          </div>
+          <div class="pillar-item">
+            <h2 class="pillar-title">Material Craftsmanship</h2>
+            <p class="pillar-desc">Brushed champagne accents, honed stone surfaces, and joinery detailed for multi-generational living.</p>
+          </div>
+          <div class="pillar-item">
+            <h2 class="pillar-title">Four Mood Presets</h2>
+            <p class="pillar-desc">Compare Empty, Luxury, Mono, and Dark studies across Living, Kitchen, Bedroom, and Balcony views.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Curated Gallery Section -->
+    <section id="residences" class="section" aria-labelledby="galleryHeading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" style="margin-bottom:8px;">Curated Views</p>
+            <h2 id="galleryHeading" class="section-title">Residence Gallery</h2>
+            <p class="section-sub">Filter across rooms and interior presets, or select any plate to inspect in full frame.</p>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="filter-row" role="group" aria-label="Room filters">
+            <span class="filter-label">Rooms</span>
+            <button class="filter-btn" type="button" data-room="all" aria-pressed="true">All 16</button>
+            <button class="filter-btn" type="button" data-room="living" aria-pressed="false">Living</button>
+            <button class="filter-btn" type="button" data-room="kitchen" aria-pressed="false">Kitchen</button>
+            <button class="filter-btn" type="button" data-room="bedroom" aria-pressed="false">Bedroom</button>
+            <button class="filter-btn" type="button" data-room="balcony" aria-pressed="false">Balcony</button>
+          </div>
+          <div class="filter-row" role="group" aria-label="Preset filters">
+            <span class="filter-label">Presets</span>
+            <button class="filter-btn" type="button" data-preset="all" aria-pressed="true">All</button>
+            <button class="filter-btn" type="button" data-preset="empty" aria-pressed="false">Empty</button>
+            <button class="filter-btn" type="button" data-preset="luxury" aria-pressed="false">Luxury</button>
+            <button class="filter-btn" type="button" data-preset="mono" aria-pressed="false">Mono</button>
+            <button class="filter-btn" type="button" data-preset="dark" aria-pressed="false">Dark</button>
+            <span class="count-readout" id="countReadout">16 Views</span>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- 3. Compact Inquiry Section -->
+    <section id="inquiry" class="section" aria-labelledby="inquiryHeading">
+      <div class="container">
+        <div class="inquiry-card">
+          <p class="eyebrow" style="margin-bottom:8px;">Consultation</p>
+          <h2 id="inquiryHeading" class="section-title">Residence Inquiry</h2>
+          <p class="section-sub">Request architectural specifications or viewing notes for your preferred room and finish.</p>
+
+          <form id="inquiryForm" class="inquiry-form" novalidate>
+            <div class="inquiry-row">
+              <div class="field">
+                <label for="inqName">Name</label>
+                <input id="inqName" name="name" type="text" placeholder="Your name" required />
+              </div>
+              <div class="field">
+                <label for="inqRoom">Room</label>
+                <select id="inqRoom" name="room">
+                  <option value="living">Living</option>
+                  <option value="kitchen">Kitchen</option>
+                  <option value="bedroom">Bedroom</option>
+                  <option value="balcony">Balcony</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="inqPreset">Preset</label>
+                <select id="inqPreset" name="preset">
+                  <option value="empty">Empty</option>
+                  <option value="luxury" selected>Luxury</option>
+                  <option value="mono">Mono</option>
+                  <option value="dark">Dark</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="inqMessage">Message</label>
+              <textarea id="inqMessage" name="message" rows="3" placeholder="Preferred residence orientation, floor notes, or questions..."></textarea>
+            </div>
+            <div class="inquiry-actions">
+              <button type="submit" class="btn-gold">Save Inquiry</button>
+              <button type="button" id="copySummaryBtn" class="btn-outline">Copy Summary</button>
+              <p id="inquiryStatus" class="status-msg" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
+    <div class="lightbox-panel">
+      <div class="lightbox-top">
+        <div id="lightboxCaption" class="lightbox-caption"></div>
+        <div class="lightbox-controls">
+          <button id="lbPrev" class="lb-btn" type="button" aria-label="Previous view">Prev</button>
+          <button id="lbNext" class="lb-btn" type="button" aria-label="Next view">Next</button>
+          <button id="lbClose" class="lb-btn" type="button" aria-label="Close lightbox">Close</button>
+        </div>
+      </div>
+      <div id="lightboxStage" class="lightbox-stage">
+        <img id="lightboxImg" alt="" />
+        <div class="lightbox-placeholder">
+          <span class="placeholder-kicker">Gold Archive Slot</span>
+          <span id="lightboxPlaceholderTitle" class="placeholder-title"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-builder">OM SAIRAM BUILDERS &amp; DEVELOPERS</p>
+      <p class="footer-tagline">Architectural Residences &bull; Gold &amp; Black Showcase</p>
+      <p class="footer-credit">TANMAY DHEPLE</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var ROOMS = ['living', 'kitchen', 'bedroom', 'balcony'];
+      var PRESETS = ['empty', 'luxury', 'mono', 'dark'];
+      var STORAGE_KEY = 'om_sairam_builders_inquiries_v1';
+
+      var ITEMS = [];
+      ROOMS.forEach(function (room) {
+        PRESETS.forEach(function (preset) {
+          ITEMS.push({
+            id: room + '-' + preset,
+            room: room,
+            preset: preset,
+            src: './panoramas/' + room + '-' + preset + '.jpg'
+          });
+        });
+      });
+
+      var activeRoom = 'all';
+      var activePreset = 'all';
+      var visibleItems = ITEMS.slice();
+      var lightboxIndex = -1;
+      var failedMap = Object.create(null);
+
+      var galleryGrid = document.getElementById('galleryGrid');
+      var countReadout = document.getElementById('countReadout');
+      var roomButtons = Array.prototype.slice.call(document.querySelectorAll('[data-room]'));
+      var presetButtons = Array.prototype.slice.call(document.querySelectorAll('[data-preset]'));
+
+      var lightbox = document.getElementById('lightbox');
+      var lightboxStage = document.getElementById('lightboxStage');
+      var lightboxImg = document.getElementById('lightboxImg');
+      var lightboxCaption = document.getElementById('lightboxCaption');
+      var lightboxPlaceholderTitle = document.getElementById('lightboxPlaceholderTitle');
+      var lbPrev = document.getElementById('lbPrev');
+      var lbNext = document.getElementById('lbNext');
+      var lbClose = document.getElementById('lbClose');
+
+      function syncFilterButtons() {
+        roomButtons.forEach(function (btn) {
+          btn.setAttribute('aria-pressed', String(btn.getAttribute('data-room') === activeRoom));
+        });
+        presetButtons.forEach(function (btn) {
+          btn.setAttribute('aria-pressed', String(btn.getAttribute('data-preset') === activePreset));
+        });
+      }
+
+      function renderGallery() {
+        visibleItems = ITEMS.filter(function (item) {
+          var roomMatch = activeRoom === 'all' || item.room === activeRoom;
+          var presetMatch = activePreset === 'all' || item.preset === activePreset;
+          return roomMatch && presetMatch;
+        });
+
+        countReadout.textContent = visibleItems.length + (visibleItems.length === 1 ? ' View' : ' Views');
+        galleryGrid.innerHTML = '';
+
+        visibleItems.forEach(function (item, idx) {
+          var card = document.createElement('button');
+          card.type = 'button';
+          card.className = 'card';
+          card.setAttribute('aria-label', 'Inspect ' + item.room + ' ' + item.preset);
+
+          var slot = document.createElement('div');
+          slot.className = 'media-slot' + (failedMap[item.id] ? ' is-missing' : '');
+
+          var img = document.createElement('img');
+          img.src = item.src;
+          img.alt = item.room + ' ' + item.preset;
+          img.loading = 'lazy';
+          img.decoding = 'async';
+          img.addEventListener('error', function () {
+            failedMap[item.id] = true;
+            slot.classList.add('is-missing');
+            if (lightboxIndex === idx && lightbox.classList.contains('is-open')) {
+              lightboxStage.classList.add('is-missing');
+            }
+          });
+
+          var placeholder = document.createElement('div');
+          placeholder.className = 'gold-placeholder';
+          placeholder.innerHTML =
+            '<span class="placeholder-kicker">Gold Slot</span>' +
+            '<span class="placeholder-title">' + item.room + ' · ' + item.preset + '</span>';
+
+          var meta = document.createElement('div');
+          meta.className = 'card-meta';
+          meta.innerHTML =
+            '<span class="card-room">' + item.room + '</span>' +
+            '<span class="card-preset">' + item.preset + '</span>';
+
+          slot.appendChild(img);
+          slot.appendChild(placeholder);
+          card.appendChild(slot);
+          card.appendChild(meta);
+
+          card.addEventListener('click', function () {
+            openLightbox(idx);
+          });
+
+          galleryGrid.appendChild(card);
+        });
+      }
+
+      function syncLightbox() {
+        if (!visibleItems.length) return;
+        if (lightboxIndex < 0) lightboxIndex = visibleItems.length - 1;
+        if (lightboxIndex >= visibleItems.length) lightboxIndex = 0;
+
+        var item = visibleItems[lightboxIndex];
+        lightboxCaption.textContent =
+          item.room + ' · ' + item.preset + ' (' + (lightboxIndex + 1) + ' / ' + visibleItems.length + ')';
+        lightboxPlaceholderTitle.textContent = item.room + ' · ' + item.preset;
+
+        if (failedMap[item.id]) {
+          lightboxStage.classList.add('is-missing');
+          lightboxImg.removeAttribute('src');
+        } else {
+          lightboxStage.classList.remove('is-missing');
+          lightboxImg.alt = item.room + ' ' + item.preset;
+          lightboxImg.src = item.src;
+        }
+      }
+
+      function openLightbox(index) {
+        lightboxIndex = index;
+        syncLightbox();
+        lightbox.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove('is-open');
+        document.body.style.overflow = '';
+        lightboxIndex = -1;
+      }
+
+      function stepLightbox(delta) {
+        if (!visibleItems.length) return;
+        lightboxIndex = (lightboxIndex + delta + visibleItems.length) % visibleItems.length;
+        syncLightbox();
+      }
+
+      lightboxImg.addEventListener('error', function () {
+        if (lightboxIndex >= 0 && visibleItems[lightboxIndex]) {
+          failedMap[visibleItems[lightboxIndex].id] = true;
+        }
+        lightboxStage.classList.add('is-missing');
+      });
+
+      lbPrev.addEventListener('click', function () { stepLightbox(-1); });
+      lbNext.addEventListener('click', function () { stepLightbox(1); });
+      lbClose.addEventListener('click', closeLightbox);
+
+      lightbox.addEventListener('click', function (e) {
+        if (e.target === lightbox) closeLightbox();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (!lightbox.classList.contains('is-open')) return;
+        if (e.key === 'Escape') closeLightbox();
+        else if (e.key === 'ArrowLeft') stepLightbox(-1);
+        else if (e.key === 'ArrowRight') stepLightbox(1);
+      });
+
+      var touchStartX = 0;
+      var touchStartY = 0;
+      lightboxStage.addEventListener('touchstart', function (e) {
+        if (!e.touches || !e.touches.length) return;
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+      }, { passive: true });
+
+      lightboxStage.addEventListener('touchend', function (e) {
+        if (!e.changedTouches || !e.changedTouches.length) return;
+        var dx = e.changedTouches[0].clientX - touchStartX;
+        var dy = e.changedTouches[0].clientY - touchStartY;
+        if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy)) {
+          stepLightbox(dx < 0 ? 1 : -1);
+        }
+      }, { passive: true });
+
+      roomButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeRoom = btn.getAttribute('data-room');
+          syncFilterButtons();
+          renderGallery();
+        });
+      });
+
+      presetButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activePreset = btn.getAttribute('data-preset');
+          syncFilterButtons();
+          renderGallery();
+        });
+      });
+
+      // Inquiry form with localStorage persistence & copyable summary
+      var form = document.getElementById('inquiryForm');
+      var statusEl = document.getElementById('inquiryStatus');
+      var copyBtn = document.getElementById('copySummaryBtn');
+      var nameInput = document.getElementById('inqName');
+      var roomSelect = document.getElementById('inqRoom');
+      var presetSelect = document.getElementById('inqPreset');
+      var messageInput = document.getElementById('inqMessage');
+
+      function readStored() {
+        try {
+          return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+        } catch (err) {
+          return [];
+        }
+      }
+
+      function writeStored(entries) {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(entries));
+        } catch (err) {
+          // Ignore storage errors
+        }
+      }
+
+      function buildSummary() {
+        var name = nameInput.value.trim() || 'Guest';
+        var room = roomSelect.value;
+        var preset = presetSelect.value;
+        var msg = messageInput.value.trim();
+        return 'OM SAIRAM BUILDERS & DEVELOPERS — Inquiry | Name: ' + name +
+          ' | Room: ' + room + ' | Preset: ' + preset +
+          (msg ? ' | Notes: ' + msg : '');
+      }
+
+      var saved = readStored();
+      if (saved.length) {
+        var latest = saved[0];
+        if (latest.name) nameInput.value = latest.name;
+        if (latest.room) roomSelect.value = latest.room;
+        if (latest.preset) presetSelect.value = latest.preset;
+      }
+
+      copyBtn.addEventListener('click', function () {
+        var summary = buildSummary();
+        var ta = document.createElement('textarea');
+        ta.value = summary;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        var copied = false;
+        try {
+          copied = document.execCommand('copy');
+        } catch (err) {
+          copied = false;
+        }
+        document.body.removeChild(ta);
+        statusEl.textContent = copied ? 'Summary copied: ' + summary : summary;
+      });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = nameInput.value.trim();
+        var room = roomSelect.value;
+        var preset = presetSelect.value;
+        var message = messageInput.value.trim();
+
+        if (!name) {
+          statusEl.textContent = 'Please enter your name.';
+          nameInput.focus();
+          return;
+        }
+
+        var list = readStored();
+        list.unshift({
+          name: name,
+          room: room,
+          preset: preset,
+          message: message,
+          timestamp: new Date().toISOString()
+        });
+        writeStored(list.slice(0, 25));
+
+        statusEl.textContent = 'Saved inquiry for ' + name + ' (' + room + ' · ' + preset + ').';
+        messageInput.value = '';
+      });
+
+      syncFilterButtons();
+      renderGallery();
+    })();
+  </script>
+</body>
+</html>
+```
